@@ -1,8 +1,8 @@
 # --- Логика анимации и ходов (без изменений) ---
 execute if score *end turn matches 0 run function comb:mechanics/an_start
 execute if score *end turn matches 1 if score *animation turn < *max turn run fill 30 -57 7 32 -59 7 birch_planks
-execute if score *end turn matches 1 if score *animation turn < *max turn unless score *level main matches 8 run schedule function comb:mechanics/animation 4t append
-execute if score *end turn matches 1 if score *animation turn < *max turn if score *level main matches 8 run schedule function comb:mechanics/animation 2t append
+execute if score *end turn matches 1 if score *animation turn < *max turn unless score *level main matches 8 run schedule function comb:mechanics/animation 4t replace
+execute if score *end turn matches 1 if score *animation turn < *max turn if score *level main matches 8 run schedule function comb:mechanics/animation 2t replace
 execute if score *end turn matches 1 if score *animation turn < *max turn run scoreboard players set *end turn -2
 execute if score *end turn matches 1 if score *animation turn >= *max turn run function comb:mechanics/end
 

@@ -16,7 +16,7 @@ execute if score *level main matches 6.. run scoreboard players set *maximum tur
 scoreboard players set *score turn 0
 #scoreboard players set *animation turn 1
 function comb:mechanics/spawn
-schedule function comb:mechanics/animation 2s append
+schedule function comb:mechanics/animation 2s replace
 bossbar set minecraft:progress players @a
 bossbar set minecraft:progress visible true
 

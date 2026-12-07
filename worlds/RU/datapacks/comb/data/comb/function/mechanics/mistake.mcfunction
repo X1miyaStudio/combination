@@ -13,4 +13,4 @@ scoreboard players add *mistakes main 1
 playsound block.note_block.didgeridoo master @a ~ ~10000 ~ 999999 0
 execute at @e[tag=this.button1] run setblock ~ ~ ~-1 mangrove_planks
 scoreboard players set @e[tag=this.button1] main 1
-schedule function comb:mechanics/start 1s
+schedule function comb:mechanics/start 1s replace

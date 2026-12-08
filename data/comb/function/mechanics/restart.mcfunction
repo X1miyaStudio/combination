@@ -1,3 +1,5 @@
+schedule clear comb:mechanics/animation
+schedule clear comb:mechanics/start
 scoreboard players operation *comboess6 main > *comboes6 main
 scoreboard players operation *comboess7 main > *comboes7 main
 scoreboard players operation *comboess8 main > *comboes8 main
@@ -16,3 +18,4 @@ scoreboard players set *comboes7 main 0
 scoreboard players set *comboes8 main 0
 scoreboard players set *comboes9 main 0
 scoreboard players set *countbutton main 0
+scoreboard players set @e[tag=button,type=marker] main 0

@@ -4,6 +4,6 @@ function comb:mechanics/spawn
 bossbar set progress visible true
 scoreboard players set *animation turn 0
 scoreboard players set *thisturn turn 1
-schedule function comb:mechanics/animation 1s append
+schedule function comb:mechanics/animation 1s replace
 playsound entity.player.levelup master @a ~ ~10000 ~ 999999
 scoreboard players set *end turn -1

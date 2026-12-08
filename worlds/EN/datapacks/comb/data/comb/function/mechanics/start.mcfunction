@@ -16,17 +16,17 @@ execute if score *level main matches 6.. run scoreboard players set *maximum tur
 scoreboard players set *score turn 0
 #scoreboard players set *animation turn 1
 function comb:mechanics/spawn
-schedule function comb:mechanics/animation 2s append
+schedule function comb:mechanics/animation 2s replace
 bossbar set minecraft:progress players @a
 bossbar set minecraft:progress visible true
 
 # --- ОБНОВЛЕННЫЕ КОМАНДЫ ВЫДАЧИ ПРЕДМЕТОВ (1.21.11) ---
 
 # Барьер (Выйти) - custom_data:{it:1}
-item replace entity @a container.8 with barrier[item_name={"text":"Quit","italic":false,"color":"dark_red","bold":true},lore=[{"text":"Для использования, нужно выбросить данный предмет.","italic":false}],enchantment_glint_override=true,custom_data={it:1}]
+item replace entity @a container.8 with barrier[item_name={"text":"Quit","italic":false,"color":"dark_red","bold":true},lore=[{"text":"Drop this item to use it.","italic":false}],enchantment_glint_override=true,custom_data={it:1}]
 
 # Книга (Рестарт) - custom_data:{it:2}
-item replace entity @a container.4 with book[item_name={"text":"Restart","italic":false,"color":"gold","bold":true},lore=[{"text":"Для использования, нужно выбросить данный предмет.","italic":false}],enchantment_glint_override=true,custom_data={it:2}]
+item replace entity @a container.4 with book[item_name={"text":"Restart","italic":false,"color":"gold","bold":true},lore=[{"text":"Drop this item to use it.","italic":false}],enchantment_glint_override=true,custom_data={it:2}]
 
 # -----------------------------------------------------
 
